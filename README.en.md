@@ -6,7 +6,6 @@ Content container with header, actions, body and footer slots.
 
 - Category：Layout
 - Since：0.1.0
-- Docs：[card](../../../docs/en/components/card.md)
 
 ## Install
 
@@ -66,21 +65,21 @@ import { UCard } from '@uilo/kit-card';
 
 ### Props
 
-| Prop        | Type        | Default | Description |
-| ----------- | ----------- | ------- | ----------- |
-| `title?`    | `string`    | `—`     | Title.      |
-| `subtitle?` | `string`    | `—`     | Subtitle.   |
-| `variant?`  | `'outlined' | 'plain' | 'raised'`   | `'outlined'` | Visual variant. |
-| `padding?`  | `'none'     | 'sm'    | 'md'        | 'lg'`        | `'md'`          | Inner padding. |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `title?` | `string` | `—` | Title. |
+| `subtitle?` | `string` | `—` | Subtitle. |
+| `variant?` | `'outlined' | 'plain' | 'raised'` | `'outlined'` | Visual variant. |
+| `padding?` | `'none' | 'sm' | 'md' | 'lg'` | `'md'` | Inner padding. |
 
 ### Slots
 
-| Slot      | Description     |
-| --------- | --------------- |
-| `header`  | Custom header.  |
-| `extra`   | Header actions. |
-| `default` | Body content.   |
-| `footer`  | Footer actions. |
+| Slot | Description |
+| --- | --- |
+| `header` | Custom header. |
+| `extra` | Header actions. |
+| `default` | Body content. |
+| `footer` | Footer actions. |
 
 ## Examples
 
