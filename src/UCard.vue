@@ -1,0 +1,118 @@
+<script setup lang="ts">
+import type { Props, Slots } from './card.types';
+
+withDefaults(defineProps<Props>(), {
+  title: '',
+  subtitle: '',
+  variant: 'outlined',
+  padding: 'md',
+});
+defineSlots<Slots>();
+</script>
+
+<template>
+  <section class="u-card" :class="[`u-card--${variant}`, `u-card--padding-${padding}`]">
+    <header v-if="title || subtitle || $slots.header || $slots.extra" class="u-card__header">
+      <div class="u-card__heading">
+        <slot name="header">
+          <h3 v-if="title" class="u-card__title">{{ title }}</h3>
+          <p v-if="subtitle" class="u-card__subtitle">{{ subtitle }}</p>
+        </slot>
+      </div>
+      <div v-if="$slots.extra" class="u-card__extra"><slot name="extra" /></div>
+    </header>
+    <div class="u-card__body"><slot /></div>
+    <footer v-if="$slots.footer" class="u-card__footer"><slot name="footer" /></footer>
+  </section>
+</template>
+
+<style scoped>
+.u-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--uilo-radius-lg);
+  background: var(--uilo-color-bg-surface);
+  color: var(--uilo-color-text-primary);
+  font-family: var(--uilo-font-sans);
+  container-type: inline-size;
+}
+
+.u-card--outlined {
+  border: 1px solid var(--uilo-color-border-default);
+}
+
+.u-card--plain {
+  border: 1px solid transparent;
+  background: var(--uilo-color-bg-subtle);
+}
+
+.u-card--raised {
+  border: 1px solid var(--uilo-color-border-default);
+  box-shadow: var(--uilo-shadow-md);
+}
+
+.u-card--padding-none .u-card__header,
+.u-card--padding-none .u-card__body,
+.u-card--padding-none .u-card__footer {
+  padding: 0;
+}
+
+.u-card--padding-sm {
+  --u-card-padding: var(--uilo-space-3);
+}
+
+.u-card--padding-md {
+  --u-card-padding: var(--uilo-space-4);
+}
+
+.u-card--padding-lg {
+  --u-card-padding: var(--uilo-space-6);
+}
+
+.u-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--uilo-space-3);
+  padding: var(--u-card-padding, var(--uilo-space-4));
+  padding-bottom: 0;
+}
+
+.u-card__heading {
+  min-width: 0;
+}
+
+.u-card__title {
+  margin: 0;
+  font-size: var(--uilo-font-size-14);
+  font-weight: var(--uilo-font-weight-semibold);
+  line-height: var(--uilo-line-height-tight);
+}
+
+.u-card__subtitle {
+  margin: var(--uilo-space-1) 0 0;
+  color: var(--uilo-color-text-muted);
+  font-size: var(--uilo-font-size-12);
+  line-height: var(--uilo-line-height-body);
+}
+
+.u-card__body {
+  min-width: 0;
+  padding: var(--u-card-padding, var(--uilo-space-4));
+}
+
+.u-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--uilo-space-2);
+  padding: var(--u-card-padding, var(--uilo-space-4));
+  padding-top: 0;
+}
+
+@container (max-width: 480px) {
+  .u-card__header {
+    flex-direction: column;
+  }
+}
+</style>

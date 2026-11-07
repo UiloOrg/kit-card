@@ -1,0 +1,13 @@
+{
+  "meta.title": "Card",
+  "meta.description": "Content container with header, actions, body and footer slots.",
+  "props.title": "Title.",
+  "props.subtitle": "Subtitle.",
+  "props.variant": "Visual variant.",
+  "props.padding": "Inner padding.",
+  "slots.header": "Custom header.",
+  "slots.extra": "Header actions.",
+  "slots.default": "Body content.",
+  "slots.footer": "Footer actions.",
+  "examples.BasicDemo": "Basic usage"
+}
