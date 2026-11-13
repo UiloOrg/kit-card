@@ -63,21 +63,21 @@ import { UCard } from '@uilo/kit-card';
 
 ### 属性
 
-| 属性 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `title?` | `string` | `—` | 标题。 |
-| `subtitle?` | `string` | `—` | 副标题。 |
-| `variant?` | `'outlined' | 'plain' | 'raised'` | `'outlined'` | 视觉变体。 |
-| `padding?` | `'none' | 'sm' | 'md' | 'lg'` | `'md'` | 内边距。 |
+| 属性        | 类型        | 默认值  | 说明      |
+| ----------- | ----------- | ------- | --------- |
+| `title?`    | `string`    | `—`     | 标题。    |
+| `subtitle?` | `string`    | `—`     | 副标题。  |
+| `variant?`  | `'outlined' | 'plain' | 'raised'` | `'outlined'` | 视觉变体。 |
+| `padding?`  | `'none'     | 'sm'    | 'md'      | 'lg'`        | `'md'`     | 内边距。 |
 
 ### 插槽
 
-| 插槽 | 说明 |
-| --- | --- |
-| `header` | 头部自定义内容。 |
-| `extra` | 头部右侧操作。 |
-| `default` | 主体内容。 |
-| `footer` | 底部操作。 |
+| 插槽      | 说明             |
+| --------- | ---------------- |
+| `header`  | 头部自定义内容。 |
+| `extra`   | 头部右侧操作。   |
+| `default` | 主体内容。       |
+| `footer`  | 底部操作。       |
 
 ## 示例
 
