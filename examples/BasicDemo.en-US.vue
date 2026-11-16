@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { UButton } from '@uilo/kit-button';
 
-import { UCard } from '../src';
+import { UCard } from '@uilo/kit-card';
 </script>
 
 <template>
