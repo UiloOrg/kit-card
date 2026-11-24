@@ -1,22 +1,19 @@
 # UCard Card
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-card/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Content container with header, actions, body and footer slots.
 
 - Category：Layout
 - Since：0.1.0
+- Repository：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-card
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-card/style.css';
 ```
 
 ## Usage
@@ -61,26 +58,26 @@ import { UCard } from '@uilo/kit-card';
 </style>
 ```
 
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+
 ## API
 
 ### Props
 
-| Prop        | Type        | Default | Description |
-| ----------- | ----------- | ------- | ----------- |
-| `title?`    | `string`    | `—`     | Title.      |
-| `subtitle?` | `string`    | `—`     | Subtitle.   |
-| `variant?`  | `'outlined' | 'plain' | 'raised'`   | `'outlined'` | Visual variant. |
-| `padding?`  | `'none'     | 'sm'    | 'md'        | 'lg'`        | `'md'`          | Inner padding. |
+| Prop        | Type                                | Default      | Description     |
+| ----------- | ----------------------------------- | ------------ | --------------- |
+| `title?`    | `string`                            | `—`          | Title.          |
+| `subtitle?` | `string`                            | `—`          | Subtitle.       |
+| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | Visual variant. |
+| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | Inner padding.  |
 
 ### Slots
 
-| Slot      | Description     |
-| --------- | --------------- |
-| `header`  | Custom header.  |
-| `extra`   | Header actions. |
-| `default` | Body content.   |
-| `footer`  | Footer actions. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
+| Slot      | Payload | Description     |
+| --------- | ------- | --------------- |
+| `header`  | —       | Custom header.  |
+| `extra`   | —       | Header actions. |
+| `default` | —       | Body content.   |
+| `footer`  | —       | Footer actions. |

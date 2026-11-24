@@ -1,22 +1,19 @@
 # UCard 卡片
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-card/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 内容分组容器，支持头部、操作、主体与底部插槽。
 
 - 分类：布局
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-card
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-card/style.css';
 ```
 
 ## 使用
@@ -59,26 +56,26 @@ import { UCard } from '@uilo/kit-card';
 </style>
 ```
 
+## 示例
+
+- `BasicDemo.vue`：基础用法
+
 ## API
 
 ### 属性
 
-| 属性        | 类型        | 默认值  | 说明      |
-| ----------- | ----------- | ------- | --------- |
-| `title?`    | `string`    | `—`     | 标题。    |
-| `subtitle?` | `string`    | `—`     | 副标题。  |
-| `variant?`  | `'outlined' | 'plain' | 'raised'` | `'outlined'` | 视觉变体。 |
-| `padding?`  | `'none'     | 'sm'    | 'md'      | 'lg'`        | `'md'`     | 内边距。 |
+| 属性        | 类型                                | 默认值       | 说明       |
+| ----------- | ----------------------------------- | ------------ | ---------- |
+| `title?`    | `string`                            | `—`          | 标题。     |
+| `subtitle?` | `string`                            | `—`          | 副标题。   |
+| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | 视觉变体。 |
+| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | 内边距。   |
 
 ### 插槽
 
-| 插槽      | 说明             |
-| --------- | ---------------- |
-| `header`  | 头部自定义内容。 |
-| `extra`   | 头部右侧操作。   |
-| `default` | 主体内容。       |
-| `footer`  | 底部操作。       |
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
+| 插槽      | 参数 | 说明             |
+| --------- | ---- | ---------------- |
+| `header`  | —    | 头部自定义内容。 |
+| `extra`   | —    | 头部右侧操作。   |
+| `default` | —    | 主体内容。       |
+| `footer`  | —    | 底部操作。       |
