@@ -1,22 +1,22 @@
-# UCard 卡片
+# UCard Card
 
-简体中文 | [English](https://github.com/UiloOrg/kit-card/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-card/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-内容分组容器，支持头部、操作、主体与底部插槽。
+Content container with header, actions, body and footer slots.
 
-- 分类：布局
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
+- Category：Layout
+- Since：0.1.0
+- Repository：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-card
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -27,17 +27,19 @@ import { UCard } from '@uilo/kit-card';
 
 <template>
   <div class="example-grid">
-    <UCard title="演示应用" subtitle="已安装 1.2.0" variant="raised">
-      <template #extra><UButton size="sm" variant="ghost">更多</UButton></template>
-      卡片主体内容，用于分组相关信息和操作。
+    <UCard title="Demo app" subtitle="Installed 1.2.0" variant="raised">
+      <template #extra><UButton size="sm" variant="ghost">More</UButton></template>
+      Card body groups related information and actions.
       <template #footer>
-        <UButton variant="primary" size="sm">启动</UButton>
-        <UButton size="sm">卸载</UButton>
+        <UButton variant="primary" size="sm">Launch</UButton>
+        <UButton size="sm">Uninstall</UButton>
       </template>
     </UCard>
-    <UCard title="纯色卡片" variant="plain" padding="sm"> 无边框的次要信息容器。 </UCard>
-    <UCard title="无内边距" padding="none">
-      <div class="example-panel">自定义内容区域</div>
+    <UCard title="Plain card" variant="plain" padding="sm">
+      Borderless container for secondary information.
+    </UCard>
+    <UCard title="No padding" padding="none">
+      <div class="example-panel">Custom content area</div>
     </UCard>
   </div>
 </template>
@@ -56,26 +58,26 @@ import { UCard } from '@uilo/kit-card';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
-### 属性
+### Props
 
-| 属性        | 类型                                | 默认值       | 说明       |
-| ----------- | ----------------------------------- | ------------ | ---------- |
-| `title?`    | `string`                            | `—`          | 标题。     |
-| `subtitle?` | `string`                            | `—`          | 副标题。   |
-| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | 视觉变体。 |
-| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | 内边距。   |
+| Prop        | Type                                | Default      | Description     |
+| ----------- | ----------------------------------- | ------------ | --------------- |
+| `title?`    | `string`                            | `—`          | Title.          |
+| `subtitle?` | `string`                            | `—`          | Subtitle.       |
+| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | Visual variant. |
+| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | Inner padding.  |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明             |
-| --------- | ---- | ---------------- |
-| `header`  | —    | 头部自定义内容。 |
-| `extra`   | —    | 头部右侧操作。   |
-| `default` | —    | 主体内容。       |
-| `footer`  | —    | 底部操作。       |
+| Slot      | Payload | Description     |
+| --------- | ------- | --------------- |
+| `header`  | —       | Custom header.  |
+| `extra`   | —       | Header actions. |
+| `default` | —       | Body content.   |
+| `footer`  | —       | Footer actions. |
