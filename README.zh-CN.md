@@ -9,6 +9,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
+- 文档：[uilo.dev/zh-CN/components/card](https://uilo.dev/zh-CN/components/card)
 
 ## 安装
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-card
 ```
 
 ## 使用
+
+```ts
+import { UCard } from '@uilo/kit-card';
+```
+
+## 示例
 
 ```vue
 <script setup lang="ts">
@@ -55,10 +62,6 @@ import { UCard } from '@uilo/kit-card';
 }
 </style>
 ```
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
 
 ## API
 

@@ -9,6 +9,7 @@ Content container with header, actions, body and footer slots.
 - Category：Layout
 - Since：0.1.0
 - Repository：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
+- Documentation：[uilo.dev/components/card](https://uilo.dev/components/card)
 
 ## Install
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-card
 ```
 
 ## Usage
+
+```ts
+import { UCard } from '@uilo/kit-card';
+```
+
+## Examples
 
 ```vue
 <script setup lang="ts">
@@ -57,10 +64,6 @@ import { UCard } from '@uilo/kit-card';
 }
 </style>
 ```
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
