@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/kit-card/blob/main/README.zh
 
 > Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
 
-Content container with header, actions, body and footer slots.
+Content container with header, actions, cover, body and footer slots.
 
 - Category：Layout
 - Since：0.1.0
@@ -30,6 +30,10 @@ import { UCard } from '@uilo/kit-card';
 import { UButton } from '@uilo/kit-button';
 
 import { UCard } from '@uilo/kit-card';
+
+const cover = `data:image/svg+xml,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#4f7cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="320" height="150" fill="url(#g)"/></svg>',
+)}`;
 </script>
 
 <template>
@@ -47,6 +51,10 @@ import { UCard } from '@uilo/kit-card';
     </UCard>
     <UCard title="No padding" padding="none">
       <div class="example-panel">Custom content area</div>
+    </UCard>
+    <UCard title="Cover card" subtitle="Lifts on hover" hoverable>
+      <template #cover><img :src="cover" alt="Blue-green gradient cover" /></template>
+      A card with a cover image for visual context.
     </UCard>
   </div>
 </template>
@@ -69,17 +77,19 @@ import { UCard } from '@uilo/kit-card';
 
 ### Props
 
-| Prop        | Type                                | Default      | Description     |
-| ----------- | ----------------------------------- | ------------ | --------------- |
-| `title?`    | `string`                            | `—`          | Title.          |
-| `subtitle?` | `string`                            | `—`          | Subtitle.       |
-| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | Visual variant. |
-| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | Inner padding.  |
+| Prop         | Type                                | Default      | Description                      |
+| ------------ | ----------------------------------- | ------------ | -------------------------------- |
+| `title?`     | `string`                            | `—`          | Title.                           |
+| `subtitle?`  | `string`                            | `—`          | Subtitle.                        |
+| `variant?`   | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | Visual variant.                  |
+| `padding?`   | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | Inner padding.                   |
+| `hoverable?` | `boolean`                           | `false`      | Whether the card lifts on hover. |
 
 ### Slots
 
 | Slot      | Payload | Description     |
 | --------- | ------- | --------------- |
+| `cover`   | —       | Top cover.      |
 | `header`  | —       | Custom header.  |
 | `extra`   | —       | Header actions. |
 | `default` | —       | Body content.   |

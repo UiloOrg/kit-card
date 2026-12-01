@@ -2,6 +2,10 @@
 import { UButton } from '@uilo/kit-button';
 
 import { UCard } from '@uilo/kit-card';
+
+const cover = `data:image/svg+xml,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#4f7cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="320" height="150" fill="url(#g)"/></svg>',
+)}`;
 </script>
 
 <template>
@@ -19,6 +23,10 @@ import { UCard } from '@uilo/kit-card';
     </UCard>
     <UCard title="No padding" padding="none">
       <div class="example-panel">Custom content area</div>
+    </UCard>
+    <UCard title="Cover card" subtitle="Lifts on hover" hoverable>
+      <template #cover><img :src="cover" alt="Blue-green gradient cover" /></template>
+      A card with a cover image for visual context.
     </UCard>
   </div>
 </template>

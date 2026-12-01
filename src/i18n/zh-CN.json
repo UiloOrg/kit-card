@@ -1,4 +1,15 @@
 {
   "meta.title": "卡片",
-  "meta.description": "内容分组容器，支持头部、操作、主体与底部插槽。"
+  "meta.description": "内容分组容器，支持头部、操作、封面、主体与底部插槽。",
+  "props.title": "标题。",
+  "props.subtitle": "副标题。",
+  "props.variant": "视觉变体。",
+  "props.padding": "内边距。",
+  "props.hoverable": "悬停时是否抬升。",
+  "slots.cover": "顶部封面。",
+  "slots.header": "自定义头部。",
+  "slots.extra": "头部右侧操作。",
+  "slots.default": "主体内容。",
+  "slots.footer": "底部操作。",
+  "examples.BasicDemo": "基础用法"
 }

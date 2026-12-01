@@ -15,10 +15,18 @@ export interface Props {
    * @default 'md'
    */
   padding?: 'none' | 'sm' | 'md' | 'lg';
+  /**
+   * 悬停时是否抬升。
+   * @default false
+   * @en Whether the card lifts on hover.
+   */
+  hoverable?: boolean;
 }
 
 /** 卡片插槽。 */
 export interface Slots {
+  /** 顶部封面。 */
+  cover: () => unknown;
   /** 头部自定义内容。 */
   header: () => unknown;
   /** 头部右侧操作。 */
@@ -36,12 +44,17 @@ withDefaults(defineProps<Props>(), {
   subtitle: '',
   variant: 'outlined',
   padding: 'md',
+  hoverable: false,
 });
 defineSlots<Slots>();
 </script>
 
 <template>
-  <section class="u-card" :class="[`u-card--${variant}`, `u-card--padding-${padding}`]">
+  <section
+    class="u-card"
+    :class="[`u-card--${variant}`, `u-card--padding-${padding}`, { 'is-hoverable': hoverable }]"
+  >
+    <div v-if="$slots.cover" class="u-card__cover"><slot name="cover" /></div>
     <header v-if="title || subtitle || $slots.header || $slots.extra" class="u-card__header">
       <div class="u-card__heading">
         <slot name="header">
@@ -65,6 +78,26 @@ defineSlots<Slots>();
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
   container-type: inline-size;
+  transition:
+    transform var(--uilo-duration-fast) var(--uilo-ease-out),
+    box-shadow var(--uilo-duration-fast) var(--uilo-ease-out);
+}
+
+.u-card.is-hoverable:hover {
+  box-shadow: var(--uilo-shadow-md);
+  transform: translateY(-2px);
+}
+
+.u-card__cover {
+  overflow: hidden;
+  border-radius: var(--uilo-radius-lg) var(--uilo-radius-lg) 0 0;
+}
+
+.u-card__cover :slotted(img),
+.u-card__cover :slotted(video) {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .u-card--outlined {
@@ -143,6 +176,16 @@ defineSlots<Slots>();
 @container (max-width: 480px) {
   .u-card__header {
     flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .u-card {
+    transition: none;
+  }
+
+  .u-card.is-hoverable:hover {
+    transform: none;
   }
 }
 </style>

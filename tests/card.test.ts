@@ -22,4 +22,13 @@ describe('UCard', () => {
       expect.arrayContaining(['u-card--raised', 'u-card--padding-lg']),
     );
   });
+
+  it('渲染封面并支持悬停抬升', () => {
+    const wrapper = mount(UCard, {
+      props: { hoverable: true },
+      slots: { cover: '<img class="cover" alt="" />' },
+    });
+    expect(wrapper.classes()).toContain('is-hoverable');
+    expect(wrapper.find('.u-card__cover .cover').exists()).toBe(true);
+  });
 });

@@ -1,10 +1,12 @@
 {
   "meta.title": "Card",
-  "meta.description": "Content container with header, actions, body and footer slots.",
+  "meta.description": "Content container with header, actions, cover, body and footer slots.",
   "props.title": "Title.",
   "props.subtitle": "Subtitle.",
   "props.variant": "Visual variant.",
   "props.padding": "Inner padding.",
+  "props.hoverable": "Whether the card lifts on hover.",
+  "slots.cover": "Top cover.",
   "slots.header": "Custom header.",
   "slots.extra": "Header actions.",
   "slots.default": "Body content.",

@@ -2,6 +2,10 @@
 import { UButton } from '@uilo/kit-button';
 
 import { UCard } from '@uilo/kit-card';
+
+const cover = `data:image/svg+xml,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#4f7cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="320" height="150" fill="url(#g)"/></svg>',
+)}`;
 </script>
 
 <template>
@@ -17,6 +21,10 @@ import { UCard } from '@uilo/kit-card';
     <UCard title="纯色卡片" variant="plain" padding="sm"> 无边框的次要信息容器。 </UCard>
     <UCard title="无内边距" padding="none">
       <div class="example-panel">自定义内容区域</div>
+    </UCard>
+    <UCard title="封面卡片" subtitle="悬停抬升" hoverable>
+      <template #cover><img :src="cover" alt="蓝绿渐变封面" /></template>
+      带封面的卡片用于展示图片与相关信息。
     </UCard>
   </div>
 </template>

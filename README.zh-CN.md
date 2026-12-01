@@ -4,7 +4,7 @@
 
 > 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
 
-内容分组容器，支持头部、操作、主体与底部插槽。
+内容分组容器，支持头部、操作、封面、主体与底部插槽。
 
 - 分类：布局
 - 起始版本：0.1.0
@@ -30,6 +30,10 @@ import { UCard } from '@uilo/kit-card';
 import { UButton } from '@uilo/kit-button';
 
 import { UCard } from '@uilo/kit-card';
+
+const cover = `data:image/svg+xml,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#4f7cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="320" height="150" fill="url(#g)"/></svg>',
+)}`;
 </script>
 
 <template>
@@ -45,6 +49,10 @@ import { UCard } from '@uilo/kit-card';
     <UCard title="纯色卡片" variant="plain" padding="sm"> 无边框的次要信息容器。 </UCard>
     <UCard title="无内边距" padding="none">
       <div class="example-panel">自定义内容区域</div>
+    </UCard>
+    <UCard title="封面卡片" subtitle="悬停抬升" hoverable>
+      <template #cover><img :src="cover" alt="蓝绿渐变封面" /></template>
+      带封面的卡片用于展示图片与相关信息。
     </UCard>
   </div>
 </template>
@@ -67,17 +75,19 @@ import { UCard } from '@uilo/kit-card';
 
 ### 属性
 
-| 属性        | 类型                                | 默认值       | 说明       |
-| ----------- | ----------------------------------- | ------------ | ---------- |
-| `title?`    | `string`                            | `—`          | 标题。     |
-| `subtitle?` | `string`                            | `—`          | 副标题。   |
-| `variant?`  | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | 视觉变体。 |
-| `padding?`  | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | 内边距。   |
+| 属性         | 类型                                | 默认值       | 说明             |
+| ------------ | ----------------------------------- | ------------ | ---------------- |
+| `title?`     | `string`                            | `—`          | 标题。           |
+| `subtitle?`  | `string`                            | `—`          | 副标题。         |
+| `variant?`   | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | 视觉变体。       |
+| `padding?`   | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | 内边距。         |
+| `hoverable?` | `boolean`                           | `false`      | 悬停时是否抬升。 |
 
 ### 插槽
 
 | 插槽      | 参数 | 说明             |
 | --------- | ---- | ---------------- |
+| `cover`   | —    | 顶部封面。       |
 | `header`  | —    | 头部自定义内容。 |
 | `extra`   | —    | 头部右侧操作。   |
 | `default` | —    | 主体内容。       |
