@@ -77,8 +77,8 @@ const cover = `data:image/svg+xml,${encodeURIComponent(
 
 | 属性         | 类型                                | 默认值       | 说明             |
 | ------------ | ----------------------------------- | ------------ | ---------------- |
-| `title?`     | `string`                            | `—`          | 标题。           |
-| `subtitle?`  | `string`                            | `—`          | 副标题。         |
+| `title?`     | `string`                            | `''`         | 标题。           |
+| `subtitle?`  | `string`                            | `''`         | 副标题。         |
 | `variant?`   | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | 视觉变体。       |
 | `padding?`   | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | 内边距。         |
 | `hoverable?` | `boolean`                           | `false`      | 悬停时是否抬升。 |

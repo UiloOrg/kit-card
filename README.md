@@ -79,8 +79,8 @@ const cover = `data:image/svg+xml,${encodeURIComponent(
 
 | Prop         | Type                                | Default      | Description                      |
 | ------------ | ----------------------------------- | ------------ | -------------------------------- |
-| `title?`     | `string`                            | `—`          | Title.                           |
-| `subtitle?`  | `string`                            | `—`          | Subtitle.                        |
+| `title?`     | `string`                            | `''`         | Title.                           |
+| `subtitle?`  | `string`                            | `''`         | Subtitle.                        |
 | `variant?`   | `'outlined' \| 'plain' \| 'raised'` | `'outlined'` | Visual variant.                  |
 | `padding?`   | `'none' \| 'sm' \| 'md' \| 'lg'`    | `'md'`       | Inner padding.                   |
 | `hoverable?` | `boolean`                           | `false`      | Whether the card lifts on hover. |

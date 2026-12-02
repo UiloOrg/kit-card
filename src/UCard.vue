@@ -1,4 +1,5 @@
 <script lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 /** 卡片属性。 */
 export interface Props {
   /** 标题。 */
@@ -39,27 +40,35 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   title: '',
   subtitle: '',
   variant: 'outlined',
   padding: 'md',
   hoverable: false,
 });
+const props = useComponentProps('UCard', rawProps);
 defineSlots<Slots>();
 </script>
 
 <template>
   <section
     class="u-card"
-    :class="[`u-card--${variant}`, `u-card--padding-${padding}`, { 'is-hoverable': hoverable }]"
+    :class="[
+      `u-card--${props.variant}`,
+      `u-card--padding-${props.padding}`,
+      { 'is-hoverable': props.hoverable },
+    ]"
   >
     <div v-if="$slots.cover" class="u-card__cover"><slot name="cover" /></div>
-    <header v-if="title || subtitle || $slots.header || $slots.extra" class="u-card__header">
+    <header
+      v-if="props.title || props.subtitle || $slots.header || $slots.extra"
+      class="u-card__header"
+    >
       <div class="u-card__heading">
         <slot name="header">
-          <h3 v-if="title" class="u-card__title">{{ title }}</h3>
-          <p v-if="subtitle" class="u-card__subtitle">{{ subtitle }}</p>
+          <h3 v-if="props.title" class="u-card__title">{{ props.title }}</h3>
+          <p v-if="props.subtitle" class="u-card__subtitle">{{ props.subtitle }}</p>
         </slot>
       </div>
       <div v-if="$slots.extra" class="u-card__extra"><slot name="extra" /></div>
