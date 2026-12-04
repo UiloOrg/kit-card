@@ -28,6 +28,7 @@ import { UCard } from '@uilo/kit-card';
 ```vue
 <script setup lang="ts">
 import { UButton } from '@uilo/kit-button';
+import { UImage } from '@uilo/kit-image';
 
 import { UCard } from '@uilo/kit-card';
 
@@ -51,7 +52,9 @@ const cover = `data:image/svg+xml,${encodeURIComponent(
       <div class="example-panel">自定义内容区域</div>
     </UCard>
     <UCard title="封面卡片" subtitle="悬停抬升" hoverable>
-      <template #cover><img :src="cover" alt="蓝绿渐变封面" /></template>
+      <template #cover
+        ><UImage class="card-cover" :src="cover" alt="蓝绿渐变封面" fit="cover"
+      /></template>
       带封面的卡片用于展示图片与相关信息。
     </UCard>
   </div>
@@ -62,6 +65,11 @@ const cover = `data:image/svg+xml,${encodeURIComponent(
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: var(--uilo-space-4);
+}
+
+.card-cover {
+  width: 100%;
+  aspect-ratio: 32 / 15;
 }
 
 .example-panel {
