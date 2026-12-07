@@ -94,7 +94,7 @@ defineSlots<Slots>();
 
 .u-card.is-hoverable:hover {
   box-shadow: var(--uilo-shadow-md);
-  transform: translateY(-2px);
+  transform: translateY(calc(-1 * var(--uilo-size-2)));
 }
 
 .u-card__cover {
@@ -110,16 +110,16 @@ defineSlots<Slots>();
 }
 
 .u-card--outlined {
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
 }
 
 .u-card--plain {
-  border: 1px solid transparent;
+  border: var(--uilo-border-width-hairline) solid transparent;
   background: var(--uilo-color-bg-subtle);
 }
 
 .u-card--raised {
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   box-shadow: var(--uilo-shadow-md);
 }
 
