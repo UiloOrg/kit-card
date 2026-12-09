@@ -87,14 +87,17 @@ defineSlots<Slots>();
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
   container-type: inline-size;
+  container-name: u-card;
   transition:
     transform var(--uilo-duration-fast) var(--uilo-ease-out),
     box-shadow var(--uilo-duration-fast) var(--uilo-ease-out);
 }
 
-.u-card.is-hoverable:hover {
-  box-shadow: var(--uilo-shadow-md);
-  transform: translateY(calc(-1 * var(--uilo-size-2)));
+@media (hover: hover) and (pointer: fine) {
+  .u-card.is-hoverable:hover {
+    box-shadow: var(--uilo-shadow-md);
+    transform: translateY(calc(-1 * var(--uilo-size-2)));
+  }
 }
 
 .u-card__cover {
@@ -182,7 +185,7 @@ defineSlots<Slots>();
   padding-top: 0;
 }
 
-@container (max-width: 480px) {
+@container u-card (width <= 480px) {
   .u-card__header {
     flex-direction: column;
   }

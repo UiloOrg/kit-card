@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UCard Card
 
 English | [简体中文](https://github.com/UiloOrg/kit-card/blob/main/README.zh-CN.md)
@@ -65,7 +72,7 @@ const cover = `data:image/svg+xml,${encodeURIComponent(
 <style scoped>
 .example-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--uilo-size-220), 1fr));
   gap: var(--uilo-space-4);
 }
 
