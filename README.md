@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-card/blob/main/README.zh
 
 Content container with header, actions, cover, body and footer slots.
 
-- Category：Layout
-- Since：0.1.0
-- Repository：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
-- Documentation：[uilo.dev/components/card](https://uilo.dev/components/card)
+- Category: Layout
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
+- Documentation: [uiloorg.github.io/kit/components/card](https://uiloorg.github.io/kit/components/card)
 
 ## Install
 
