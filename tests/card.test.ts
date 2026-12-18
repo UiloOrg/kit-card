@@ -1,7 +1,7 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 
-import UCard from '../src/UCard.vue';
+import { UCard } from '../src';
 
 describe('UCard', () => {
   it('渲染标题、副标题与头/脚插槽', () => {
