@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-card/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 内容分组容器，支持头部、操作、封面、主体与底部插槽。
 
 - 分类：布局
