@@ -12,7 +12,6 @@
 内容分组容器，支持头部、操作、封面、主体与底部插槽。
 
 - 分类：布局
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-card](https://github.com/UiloOrg/kit-card)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/card](https://uiloorg.github.io/kit/zh-CN/components/card)
 
