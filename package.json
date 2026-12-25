@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-card",
   "version": "1.0.0",
-  "description": "Uilo base-vue UCard 组件",
+  "description": "UCard component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
